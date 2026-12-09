@@ -1,0 +1,297 @@
+╔════════════════════════════════════════════════════════════════╗
+║                 MANAKEDY HOLDINGS WEBSITE                      ║
+║                   QUICK REFERENCE CARD                         ║
+╚════════════════════════════════════════════════════════════════╝
+
+📁 PROJECT LOCATION:
+c:\Users\ktebe\OneDrive\Desktop\Work\Manakedi
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📄 WEBSITE FILES:
+  ✓ index.html         → Homepage
+  ✓ about.html         → About Us page
+  ✓ services.html      → Services page
+  ✓ gallery.html       → Gallery page
+  ✓ contact.html       → Contact & Booking page
+  ✓ css/style.css      → All styling
+  ✓ js/script.js       → All functionality
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 DOCUMENTATION:
+  📖 README.md                  → Full documentation
+  🚀 QUICK_START_GUIDE.md      → Setup instructions
+  ✅ TESTING_CHECKLIST.md      → Testing guide
+  🎯 PROJECT_COMPLETE.md       → Project summary
+  🖼️ UPLOAD_IMAGES_HERE.txt   → Image instructions
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📞 BUSINESS CONTACT INFO (IN WEBSITE):
+  Company:   Manakedy Holdings
+  Trading:   Manakedy Bartending Service
+  Manager:   Mr. Herman Moganedi
+  Phone:     071 636 8014
+  WhatsApp:  +27 71 636 8014
+  Location:  Ga Mogashoa Village, Jane Furse, Limpopo
+  TikTok:    @manakedy2
+  Hours:     Open 24 Hours (subject to availability)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎨 DESIGN COLORS:
+  Primary Black:    #101010
+  Metallic Gold:    #D4AF37
+  White:            #FFFFFF
+  Charcoal:         #252525
+  Light Grey:       #F5F5F5
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🖼️ REQUIRED IMAGES (assets/images/ folder):
+
+  BRANDING:
+  • logo.png
+  • favicon.png
+  • hero-bg.jpg
+
+  TEAM:
+  • team-1.jpg to team-4.jpg
+  • manager.jpg
+
+  BARTENDERS:
+  • bartenders-1.jpg to bartenders-4.jpg
+
+  STAFF:
+  • waitresses-1.jpg
+  • cleaning-team.jpg
+
+  SERVICES:
+  • cocktail-bar.jpg
+  • bar-equipment.jpg
+  • cocktail-preparation.jpg
+
+  EVENTS:
+  • wedding-event.jpg
+  • event-1.jpg to event-5.jpg
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 TO LAUNCH WEBSITE:
+
+  STEP 1: Upload images to assets/images/
+  STEP 2: Test locally (double-click index.html)
+  STEP 3: Deploy to GitHub Pages (FREE) or web hosting
+  STEP 4: Share your URL everywhere!
+
+  Detailed instructions: See QUICK_START_GUIDE.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔗 IMPORTANT LINKS TO UPDATE:
+
+  Facebook: Replace "#" with your Facebook page URL
+  
+  Files to update:
+  • index.html
+  • about.html
+  • services.html
+  • gallery.html
+  • contact.html
+  
+  Look for: <a href="#" ... title="Facebook"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚡ KEY FEATURES:
+
+  ✅ 5 fully functional pages
+  ✅ Mobile responsive design
+  ✅ WhatsApp booking integration
+  ✅ Interactive gallery with lightbox
+  ✅ Booking form with validation
+  ✅ FAQ accordion
+  ✅ SEO optimized
+  ✅ Fast loading
+  ✅ No monthly fees
+  ✅ No technical maintenance needed
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📱 WHATSAPP INTEGRATION:
+
+  Number: +27 71 636 8014 (embedded throughout site)
+  
+  Booking methods:
+  • Floating button (all pages)
+  • Service-specific buttons
+  • Contact form submission
+  • Direct links from services
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🛠️ QUICK EDITS:
+
+  Change Text:
+  → Open HTML file in Notepad
+  → Find and edit text
+  → Save and re-upload
+
+  Change Colors:
+  → Open css/style.css
+  → Edit :root variables at top
+  → Save and re-upload
+
+  Add Images:
+  → Upload to assets/images/
+  → Use exact filenames from list
+  → Refresh browser
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ BEFORE LAUNCH CHECKLIST:
+
+  □ Images uploaded
+  □ Social links updated
+  □ Contact info verified
+  □ Tested on mobile
+  □ All links work
+  □ WhatsApp tested
+  □ Form works
+  □ Gallery works
+  □ All pages load
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🌐 DEPLOYMENT OPTIONS:
+
+  OPTION 1 - GitHub Pages (FREE):
+  • Create GitHub account
+  • Upload files
+  • Enable Pages
+  • Get free URL
+  
+  OPTION 2 - Web Hosting:
+  • Buy hosting + domain
+  • Upload via FTP
+  • Get custom URL (www.manakedy.co.za)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📊 WEBSITE PAGES STRUCTURE:
+
+  HOME PAGE:
+  • Hero section
+  • Welcome
+  • Services preview (5)
+  • Events (10 types)
+  • Why choose us (6 reasons)
+  • Team showcase
+  • Gallery preview
+  • Booking banner
+
+  ABOUT PAGE:
+  • Company info
+  • Mission, vision, values
+  • Management profile
+  • Team categories (4)
+
+  SERVICES PAGE:
+  • Bartending Services
+  • Cocktail Bar
+  • Ushering Services
+  • After-Event Cleaning
+  • Staff for Hire
+
+  GALLERY PAGE:
+  • 8 filter categories
+  • Lightbox viewer
+  • Touch/keyboard navigation
+
+  CONTACT PAGE:
+  • Contact information
+  • Booking form (9 fields)
+  • FAQ section (9 items)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 SUCCESS METRICS TO TRACK:
+
+  • Website visitors
+  • WhatsApp inquiries
+  • Booking conversions
+  • Most viewed pages
+  • Popular services
+  • Mobile vs desktop usage
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 PRO TIPS:
+
+  ✓ Upload high-quality images for best impression
+  ✓ Test website on actual mobile devices
+  ✓ Share URL on all social media platforms
+  ✓ Add URL to business cards
+  ✓ Update Google My Business with website
+  ✓ Ask customers to share your website
+  ✓ Monitor WhatsApp inquiries from site
+  ✓ Keep contact information current
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🆘 TROUBLESHOOTING:
+
+  Images not showing?
+  → Check filenames match exactly
+  → Ensure in assets/images/ folder
+
+  Form not working?
+  → Test with WhatsApp installed
+  → Check browser console for errors
+
+  Mobile menu not opening?
+  → Clear browser cache
+  → Check JavaScript is enabled
+
+  WhatsApp not opening?
+  → Verify number format: +27716368014
+  → Test on device with WhatsApp
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📝 NEED HELP?
+
+  Read documentation:
+  • README.md → Technical details
+  • QUICK_START_GUIDE.md → Setup help
+  • TESTING_CHECKLIST.md → Testing guide
+  • PROJECT_COMPLETE.md → Full summary
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ PROJECT STATUS:
+
+  Development:        ✅ COMPLETE
+  Testing:            ⏳ YOUR TURN
+  Images:             ⏳ UPLOAD NEEDED
+  Deployment:         ⏳ READY WHEN YOU ARE
+  Documentation:      ✅ COMPLETE
+  
+  🚀 READY TO LAUNCH!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎉 CONGRATULATIONS!
+
+Your premium website is complete and ready to help grow your 
+business. Upload your images, deploy online, and start receiving 
+bookings through your professional new website!
+
+Any Event. Anytime. Anywhere. 🍸
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+© 2026 Manakedy Holdings. All Rights Reserved.
+
+╚════════════════════════════════════════════════════════════════╝
